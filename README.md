@@ -1,17 +1,10 @@
-# QGIS Terrain Mapping
+# TerrainForge
 
-A terrain and topographic mapping project of the Hamilton–Burlington area in Ontario, Canada, created in QGIS using Natural Resources Canada elevation and topographic data.
+TerrainForge maps Hamilton–Burlington, Ontario, with QGIS. The [topographic map](#map-1--topographic-map) emphasizes contours and reference features. The [terrain map](#map-2--terrain-map) combines elevation colours and hillshade to show relief. Both use **1:50,000** scale and **NAD83 / UTM Zone 17N**.
 
 ![Terrain map](images/terrain-map.png)
 
-## Project Overview
-
-This project demonstrates how raster and vector geospatial data can be combined to communicate both landform and human geography. Two map products were created at **1:50,000** using **NAD83 / UTM Zone 17N**:
-
-- a **topographic map** emphasizing contours, elevation points, hydrography, roads, residential areas, and wooded areas;
-- a **terrain map** combining a digital elevation model (DEM), hillshade, hypsometric tinting, and vector overlays to produce a more intuitive representation of relief.
-
-The work originated as a GEOG 181 cartography project and has been reorganized here as a reproducible GIS portfolio project.
+The maps originated in GEOG 181 cartography coursework.
 
 ## Tools and Techniques
 
