@@ -84,9 +84,7 @@ For the portfolio version, the seven CanVec vector layers used by the maps were 
 
 ## Open the QGIS Project
 
-1. Clone or download this repository.
-2. Open `project/terrain-mapping.qgz` in QGIS 3.x.
-3. The project uses relative paths and should load the bundled raster and GeoPackage data automatically.
+Clone or extract the repository and open [project/terrain-mapping.qgz](project/terrain-mapping.qgz) in QGIS 3.x. Keep [data/](data/) beside the project directory so QGIS can find the bundled DEM, hillshade, and GeoPackage.
 
 ## Data Sources
 
